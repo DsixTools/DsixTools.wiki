@@ -33,7 +33,5 @@ The rest of the coefficients belong to the following **Categories**:
 
 ***
 
-**Category 1:** 2F general 3 × 3 matrix
+The list of independent coefficients in each category is given in Table 8 of the [manual](https://dsixtools.github.io/files/manual.pdf). 
 
-
-      
