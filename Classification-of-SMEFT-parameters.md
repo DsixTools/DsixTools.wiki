@@ -33,5 +33,5 @@ The rest of the coefficients belong to the following **Categories**:
 
 ***
 
-The list of independent coefficients in each category is given in Table 8 of the [manual](https://dsixtools.github.io/files/manual.pdf).   The derivation of all the redundant coefficients based on the symmetry properties of each operator is done internally by the code in input.m. 
+The list of independent coefficients in each category is given in Table 8 of the [manual](https://dsixtools.github.io/files/manual.pdf).   The derivation of all the redundant coefficients based on the symmetry properties of each operator is done internally by the code in "input.m". 
  
