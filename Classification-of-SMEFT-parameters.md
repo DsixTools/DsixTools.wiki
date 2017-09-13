@@ -1,10 +1,10 @@
-The SMEFT up to dimension six contains a very large number of parameters once the flavour structure is taken into account.  Operators involving fermions usually posess specific symmetries under the exchange of flavour indices which must be taken into account.   
+The SMEFT up to dimension six contains a very large number of parameters once the flavor structure is taken into account.  Operators involving fermions usually possess specific symmetries under the exchange of flavor indices which must be taken into account.   
 
-In DsixTools, the user only has to give as input an irreducible set of parameters while the rest is derived internally taking into account the corresponding flavour symmetries of the operators.  In the same way, the DsixTools output only presents the values for this irreducible set of parameters.   The organization of the SMEFT parameters used in DsixTools is specified on the [manual](https://dsixtools.github.io/files/manual.pdf) in Appendix E.1 _"SMEFT parameters"_.
+In DsixTools, the user only has to give as input an irreducible set of parameters while the rest is derived internally taking into account the corresponding flavor symmetries of the operators.  In the same way, the DsixTools output only presents the values for this irreducible set of parameters.   The organization of the SMEFT parameters used in DsixTools is specified on the [manual](https://dsixtools.github.io/files/manual.pdf) in Appendix E.1 _"SMEFT parameters"_.
   
-Each SMEFT operator is assigned a **Category** according to its symmetries under the exchange of flavour indices.  A **Type** label is also given to provide further information.   
+Each SMEFT operator is assigned a **Category** according to its symmetries under the exchange of flavor indices.  A **Type** label is also given to provide further information.   
 
-For example, all objects with no flavour indices are assigned to the **Category** **0** and are of **Type** **0F** (cero flavour indices).  
+For example, all objects with no flavor indices are assigned to the **Category** **0** and are of **Type** **0F** (cero flavor indices).  
 
 
 The rest of the coefficients belong to the following **Categories**:
