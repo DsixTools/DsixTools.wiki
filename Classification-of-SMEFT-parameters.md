@@ -15,11 +15,11 @@ The rest of the coefficients belong to the following **Categories**:
 
 **3:** 4F general 3×3×3×3 object
 
-**4:** 4F two identical ψ ̄ ψ currents
+**4:** 4F two identical fermion currents
 
-**5:** 4F two independent ψ ̄ ψ currents
+**5:** 4F two independent fermion currents
 
-**6:** 4F two identical ψ ̄ ψ currents - special case C_ee
+**6:** 4F two identical fermion currents - special case C_ee
 
 **7:** 4F Baryon-number-violating - special case C_qque
 
