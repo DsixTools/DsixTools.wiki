@@ -1,4 +1,3 @@
-## ********Welcome to the DsixTools wiki!********
+## ********# Welcome to the DsixTools wiki!********
 
-### Classification of SMEFT parameters in DsixTools
-
+* Classification of SMEFT parameters
