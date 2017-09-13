@@ -9,6 +9,9 @@ For example, all objects with no flavour indices are assigned to the **Category*
 
 The rest of the coefficients belong to the following **Categories**:
 
+
+***
+
 **1:** 2F general 3 × 3 matrix
 
 **2:** 2F Hermitian matrix
@@ -26,6 +29,9 @@ The rest of the coefficients belong to the following **Categories**:
 **8:** 4F Baryon-number-violating - special case C_qqql
 
 **9:** 2F symmetric matrix
+
+
+***
 
 
       
