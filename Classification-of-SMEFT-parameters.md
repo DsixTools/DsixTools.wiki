@@ -9,23 +9,23 @@ For example, all objects with no flavour indices are assigned to the **Category*
 
 The rest of the coefficients belong to the following **Categories**:
 
-1: 2F general 3 × 3 matrix
+**1:** 2F general 3 × 3 matrix
 
-2: 2F Hermitian matrix
+**2:** 2F Hermitian matrix
 
-3: 4F general 3×3×3×3 object
+**3:** 4F general 3×3×3×3 object
 
-4: 4F two identical ψ ̄ ψ currents
+**4:** 4F two identical ψ ̄ ψ currents
 
-5: 4F two independent fermion currents
+**5:** 4F two independent fermion currents
 
-6: 4F two identical fermion currents - special case C_ee
+**6:** 4F two identical fermion currents - special case C_ee
 
-7: 4F Baryon-number-violating - special case C_qque
+**7:** 4F Baryon-number-violating - special case C_qque
 
-8: 4F Baryon-number-violating - special case C_qqql
+**8:** 4F Baryon-number-violating - special case C_qqql
 
-9: 2F symmetric matrix
+**9:** 2F symmetric matrix
 
 
       
