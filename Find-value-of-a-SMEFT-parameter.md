@@ -1,4 +1,4 @@
-After running the SMEFTrunner module, the results for the SMEFT parameters are saved in the array outSMEFTrunner as a function of _t = log_10(mu)_.
+After running the **SMEFTrunner** module, the results for the SMEFT parameters are saved in the array **outSMEFTrunner** as a function of _t = log_10(mu)_.
 
 Getting the value of a given SMEFT parameter at a given scale _t0_ can be done using 
 
@@ -9,4 +9,6 @@ and then
 `outSMEFTrunner[[position]]/.t->t0`
 
 
-The first command `FindParameterSMEFT[parameter]` is used to find the location of a given SMEFT parameter on the Parameters global array. The ordering of the Parameters global array is described in Table 8 of the [manual](https://dsixtools.github.io/files/manual.pdf)
+The first command `FindParameterSMEFT[parameter]` is used to find the location of a given SMEFT parameter on the Parameters global array. The ordering of the Parameters global array is described in Table 8 of the [manual](https://dsixtools.github.io/files/manual.pdf).   For example, finding the location of the Higgs mass term is done via 
+
+`FindParameterSMEFT[m2]`
