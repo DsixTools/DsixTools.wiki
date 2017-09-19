@@ -12,3 +12,5 @@ and then
 The first command `FindParameterSMEFT[parameter]` is used to find the location of a given SMEFT parameter on the Parameters global array. The ordering of the Parameters global array is described in Table 8 of the [manual](https://dsixtools.github.io/files/manual.pdf).   For example, finding the location of the Higgs mass term is done via 
 
 `FindParameterSMEFT[m2]`
+
+which would return `{5}`.
