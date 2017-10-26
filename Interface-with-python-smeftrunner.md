@@ -1,4 +1,4 @@
-[python-smeftrunner](https://github.com/DsixTools/python-smeftrunner) is a Python implementation of the SMEFTrunner module written by Xuanyou Pan and David Straub.  
+[python-smeftrunner](https://github.com/DsixTools/python-smeftrunner) is a Python implementation of the **SMEFTrunner** module written by Xuanyou Pan and David Straub.  
 
 DsixTools now provides an interface to python-smeftrunner, allowing the user to run the numerical evolution of the SMEFT RGE using python-smeftrunner within a Mathematica notebook.    
 
