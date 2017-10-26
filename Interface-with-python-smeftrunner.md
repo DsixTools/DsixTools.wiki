@@ -16,7 +16,7 @@ Website: https://github.com/DsixTools/python-smeftrunner
 Running finished!
 Input: SMEFT Wilson coefficients`
 
-and produce a file _Output_SMEFTrunner_python.dat_ with the output.  
+and produce a file "Output_SMEFTrunner_python.dat" with the output.  
 
 
     
