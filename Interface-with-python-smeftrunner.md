@@ -20,7 +20,7 @@ After running it should produce the message
 
 `Input: SMEFT Wilson coefficients`
 
-and produce a file _Output_SMEFTrunner_python.dat_ with the output.  
+and produce a file _Output_SMEFTrunner.dat_ with the output.  
 
 
     
