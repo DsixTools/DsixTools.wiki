@@ -10,11 +10,11 @@ This command will load the input cards for the Wilson coefficients and the Stand
 
 After running it should produce the message
 
-`Running\\
-Using the python-smeftrunner package by Xuanyou Pan and David Straub
-Website: https://github.com/DsixTools/python-smeftrunner
-Running finished!
-Input: SMEFT Wilson coefficients`
+`Running`
+`Using the python-smeftrunner package by Xuanyou Pan and David Straub`
+`Website: https://github.com/DsixTools/python-smeftrunner`
+`Running finished!`
+`Input: SMEFT Wilson coefficients`
 
 and produce a file _Output_SMEFTrunner_python.dat_ with the output.  
 
