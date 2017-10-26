@@ -6,7 +6,7 @@ Running python-smeftrunner from DsixTools can be done after loading the **SMEFTr
 
 `RunRGEsSMEFTpython["Options.dat", "wc_input_card.dat","sm_input_card.dat"];`
 
-This command will load the input cards for the Wilson coefficients and the Standard Model parameters and extract the initial and final energy scales for the RGE evolution from _Options.dat_ card.  
+This command will load the input cards for the Wilson coefficients and the Standard Model parameters and extract the initial and final energy scales for the RGE evolution from the _Options.dat_ card.  
 
 After running it should produce the message
 
